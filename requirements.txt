@@ -1,0 +1,10 @@
+# Screen Capture Library Dependencies
+
+# 核心依赖（GDI后端）
+numpy>=1.19.0
+pywin32>=300
+
+# 可选依赖
+mss>=6.1.0            # DXGI高性能后端（推荐安装）
+opencv-python>=4.5.0  # 用于cv2格式输出和图像处理
+Pillow>=8.0.0         # 用于PIL格式输出
